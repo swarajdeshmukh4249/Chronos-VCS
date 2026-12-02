@@ -1,0 +1,177 @@
+[
+ {
+  "n": 71,
+  "date": "2026-10-30",
+  "who": "Tanishka",
+  "branch": "tanishka-ripple-test",
+  "title": "Test the knock-on cells a paradox names"
+ },
+ {
+  "n": 70,
+  "date": "2026-10-30",
+  "who": "Tanishka",
+  "branch": "tanishka-ripple",
+  "title": "Paradoxes name the cells they knock on; tidier diffs in chrono view"
+ },
+ {
+  "n": 69,
+  "date": "2026-10-29",
+  "who": "Tanishka",
+  "branch": "tanishka-stretch",
+  "title": "Stretch: log --graph, checkout --before, --explain (#20, #21, #22)"
+ },
+ {
+  "n": 68,
+  "date": "2026-10-29",
+  "who": "Tanishka",
+  "branch": "tanishka-view",
+  "title": "chrono view: a time-machine web page for the repository"
+ },
+ {
+  "n": 67,
+  "date": "2026-10-29",
+  "who": "Tanishka",
+  "branch": "tanishka-phase-4",
+  "title": "Phase 4: DependencyAwareMerge and MergeImpactReport (#34, #35)"
+ },
+ {
+  "n": 59,
+  "date": "2026-10-29",
+  "who": "Tanishka",
+  "branch": "tanishka-range-deps",
+  "title": "Keep ranges as ranges: fast whole-column SUM, and range-aware dependents for #34"
+ },
+ {
+  "n": 65,
+  "date": "2026-10-29",
+  "who": "Swaraj",
+  "branch": "swaraj-row-pairing",
+  "title": "Don't count empty columns when deciding if a row is the same row (#57 fix)"
+ },
+ {
+  "n": 64,
+  "date": "2026-10-29",
+  "who": "Swaraj",
+  "branch": "swaraj-demo-test",
+  "title": "Run the whole demo script as a test (#37)"
+ },
+ {
+  "n": 63,
+  "date": "2026-10-29",
+  "who": "Swaraj",
+  "branch": "swaraj-conflict-messages",
+  "title": "Plain-English conflict messages: say what the conflict actually is (#19)"
+ },
+ {
+  "n": 60,
+  "date": "2026-10-29",
+  "who": "Swaraj",
+  "branch": "swaraj-csv-routing",
+  "title": "Route .csv files to CellDiff and CellMerge: the two layers meet (#15)"
+ },
+ {
+  "n": 62,
+  "date": "2026-10-29",
+  "who": "Swaraj",
+  "branch": "swaraj-nlp-confirm",
+  "title": "Plain English, step 3: ask before overwriting, and offer the near misses (#18)"
+ },
+ {
+  "n": 61,
+  "date": "2026-10-29",
+  "who": "Swaraj",
+  "branch": "swaraj-nlp-details",
+  "title": "Plain English, step 2: times, branches, files and messages out of a request (#17)"
+ },
+ {
+  "n": 58,
+  "date": "2026-10-29",
+  "who": "Swaraj",
+  "branch": "swaraj-nlp",
+  "title": "Plain English, step 1: tokenizer and IntentMatcher hierarchy (#16)"
+ },
+ {
+  "n": 57,
+  "date": "2026-10-27",
+  "who": "Tanishka",
+  "branch": "tanishka-phase-3",
+  "title": "Phase 3: CellDiff and CellMerge for .csv sheets (#32, #33)"
+ },
+ {
+  "n": 56,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "swaraj-undo",
+  "title": "Command pattern, CommandFactory and chrono undo (#14)"
+ },
+ {
+  "n": 55,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "swaraj-merge",
+  "title": "Merging: merge base, three-way LineMerge, chrono merge (#12, #13)"
+ },
+ {
+  "n": 54,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "swaraj-branches",
+  "title": "Branches: create, switch, list (#8)"
+ },
+ {
+  "n": 53,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "swaraj-diff",
+  "title": "Line diff and chrono diff (#11), const strategies (#46)"
+ },
+ {
+  "n": 52,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "swaraj-hashing",
+  "title": "Content hashing and chrono verify (#9, #10)"
+ },
+ {
+  "n": 51,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "swaraj-storage-fixes",
+  "title": "Storage fixes from #42 review, and chrono show"
+ },
+ {
+  "n": 50,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "swaraj-ci",
+  "title": "Add GitHub Actions CI (Linux, macOS, Windows) and a README"
+ },
+ {
+  "n": 49,
+  "date": "2026-10-27",
+  "who": "Tanishka",
+  "branch": "tanishka-phase-2",
+  "title": "Phase 2: DependencyGraph, DFS cycle detection, CSV load/save, friendly errors"
+ },
+ {
+  "n": 47,
+  "date": "2026-10-27",
+  "who": "Tanishka",
+  "branch": "Tanishka",
+  "title": "Fix #41 review: evaluator caching, long chains, cell limits, overflow, and MinGW static linking"
+ },
+ {
+  "n": 42,
+  "date": "2026-10-27",
+  "who": "Swaraj",
+  "branch": "Swaraj",
+  "title": "Phase 1: Version control core (commit, log, storage, checkout, revert)"
+ },
+ {
+  "n": 41,
+  "date": "2026-10-27",
+  "who": "Tanishka",
+  "branch": "Tanishka",
+  "title": "Phase 0 + Phase 1: Project skeleton, common abstractions, and spreadsheet formula engine"
+ }
+]
